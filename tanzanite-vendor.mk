@@ -600,7 +600,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/tanzanite/proprietary/vendor/etc/init/android.hardware.media.c2-mediatek-64b.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.media.c2-mediatek-64b.rc \
     vendor/xiaomi/tanzanite/proprietary/vendor/etc/init/android.hardware.secure_element@1.2-service-mediatek.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.secure_element@1.2-service-mediatek.rc \
     vendor/xiaomi/tanzanite/proprietary/vendor/etc/init/android.hardware.security.keymint.mitee@4.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.security.keymint.mitee@4.0-service.rc \
-    vendor/xiaomi/tanzanite/proprietary/vendor/etc/init/android.hardware.wifi-service-lazy-mtk.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.wifi-service-lazy-mtk.rc \
     vendor/xiaomi/tanzanite/proprietary/vendor/etc/init/audiocmdservice_atci.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/audiocmdservice_atci.rc \
     vendor/xiaomi/tanzanite/proprietary/vendor/etc/init/boardid.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/boardid.rc \
     vendor/xiaomi/tanzanite/proprietary/vendor/etc/init/camerahalserver.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/camerahalserver.rc \
@@ -1305,7 +1304,7 @@ PRODUCT_PACKAGES += \
     libwa_dof \
     libwa_rtdof \
     libwapi \
-    libwifi-hal \
+    libwifi-hal-mtk \
     libwifinvram \
     libwifinvramdata \
     libwo \
@@ -1934,7 +1933,6 @@ PRODUCT_PACKAGES += \
     android.hardware.security.keymint-service.mitee.xml \
     android.hardware.security.secureclock-service.mitee.xml \
     android.hardware.security.sharedsecret-service.mitee.xml \
-    android.hardware.wifi-service-mtk.xml \
     dms-service.xml \
     fp-aidl.xml \
     gnss-default-mtk.xml \
@@ -1972,7 +1970,6 @@ PRODUCT_PACKAGES += \
     android.hardware.secure_element@1.2-service-mediatek \
     android.hardware.security.keymint@4.0-service.mitee \
     android.hardware.vibrator-service.mediatek \
-    android.hardware.wifi-service-lazy-mtk \
     android.hardware.graphics.allocator-V2-service-mediatek.mt6789 \
     camerahalserver \
     mtkfusionrild \
